@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Caio Black 89</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Arial', sans-serif;
+      background: #0d0d0d;
+      color: #fff;
+    }
+    header, footer {
+      background: #111;
+      text-align: center;
+      padding: 20px;
+    }
+    nav a {
+      margin: 0 15px;
+      color: #0ff;
+      text-decoration: none;
+    }
+    .hero {
+      background: url('https://media.giphy.com/media/3o6ZtpxSZbQRRnwCKQ/giphy.gif') no-repeat center center;
+      background-size: cover;
+      height: 300px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 36px;
+      font-weight: bold;
+      text-shadow: 2px 2px 10px black;
+    }
+    .section {
+      padding: 40px 20px;
+      text-align: center;
+    }
+    .games img {
+      width: 200px;
+      margin: 15px;
+      border-radius: 12px;
+      transition: 0.3s;
+    }
+    .games img:hover {
+      transform: scale(1.05);
+    }
+    .pix {
+      background: #222;
+      padding: 20px;
+      border-radius: 8px;
+      margin-top: 20px;
+    }
+    input, button {
+      padding: 10px;
+      margin: 10px;
+      border-radius: 6px;
+      border: none;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Caio Black 89</h1>
+    <nav>
+      <a href="#home">Início</a>
+      <a href="#jogos">Jogos</a>
+      <a href="#cadastro">Cadastro</a>
+      <a href="#regras">Regras</a>
+      <a href="#suporte">Suporte</a>
+    </nav>
+  </header>
+
+  <div class="hero" id="home">
+    🎰 Bem-vindo ao Caio Black 89 🎰
+  </div>
+
+  <section class="section games" id="jogos">
+    <h2>Jogos Disponíveis</h2>
+    <img src="https://i.imgur.com/RPZkkJg.png" alt="Tigrinho">
+    <img src="https://i.imgur.com/ig90eIP.png" alt="Roleta">
+    <img src="https://i.imgur.com/QgP9dd4.png" alt="Blackjack">
+  </section>
+
+  <section class="section" id="cadastro">
+    <h2>Cadastro/Login</h2>
+    <input type="text" placeholder="Usuário">
+    <input type="password" placeholder="Senha">
+    <br>
+    <button>Entrar</button>
+    <button>Cadastrar</button>
+  </section>
+
+  <section class="section pix">
+    <h3>Depósitos via Pix</h3>
+    <p>Use a chave Pix abaixo para jogar:</p>
+    <strong>kaiodocapa89@gmail.com</strong>
+  </section>
+
+  <section class="section" id="regras">
+    <h2>Regras do Jogo</h2>
+    <p>1. Proibido menores de 18 anos.</p>
+    <p>2. Jogue com responsabilidade.</p>
+    <p>3. Os depósitos não são reembolsáveis.</p>
+  </section>
+
+  <section class="section" id="suporte">
+    <h2>Suporte</h2>
+    <p>Para ajuda, entre em contato por e-mail: suporte@caioblack89.com</p>
+  </section>
+
+  <footer>
+    &copy; 2025 Caio Black 89 - Todos os direitos reservados.
+  </footer>
+</body>
+</html>
